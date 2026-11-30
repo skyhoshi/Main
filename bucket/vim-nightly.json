@@ -1,5 +1,5 @@
 {
-    "version": "9.2.1420",
+    "version": "9.2.1434",
     "description": "A highly configurable text editor for efficiently creating and changing any kind of text.",
     "homepage": "https://www.vim.org",
     "license": "Vim",
@@ -10,12 +10,12 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1420/gvim_9.2.1420_x64.zip",
+                "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1434/gvim_9.2.1434_x64.zip",
                 "https://raw.githubusercontent.com/ScoopInstaller/Main/master/scripts/vim/install-context.reg",
                 "https://raw.githubusercontent.com/ScoopInstaller/Main/master/scripts/vim/uninstall-context.reg"
             ],
             "hash": [
-                "c03dedfacab085703ec408c8f7e0fa5550ddd378a04a15ee26bd112c09360050",
+                "12dfc71dae76ca0830d24b30cf36d894018569cb1b1b891ae5c1777578614002",
                 "16a29881837047d783e8556506c73bbb292bdfefe042d77564d3c166d92b9d98",
                 "49225d3470bf4b397d3cab865eddca6e47610be356f812588588c2661a11557e"
             ]
