@@ -1,12 +1,12 @@
 {
-    "version": "0.233.0",
+    "version": "0.234.0",
     "description": "A simple CLI tool for creating clusters on EKS - Amazon’s new managed Kubernetes service for EC2.",
     "homepage": "https://eksctl.io",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/weaveworks/eksctl/releases/download/v0.233.0/eksctl_Windows_amd64.zip",
-            "hash": "d81c3097ee0e19b93cabf21fe40d4e4e075de0a98d9adb7ad1abd20eadd152bc"
+            "url": "https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_Windows_amd64.zip",
+            "hash": "cbb99d8451fe0bb1287505276cada91c40ac2dfb213989d071f914d8251e75d1"
         }
     },
     "bin": "eksctl.exe",
