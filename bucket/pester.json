@@ -1,11 +1,11 @@
 {
-    "version": "6.3.0",
+    "version": "6.3.1",
     "description": "Pester is a test and mock framework for PowerShell.",
     "homepage": "https://github.com/pester/Pester",
     "license": "Apache-2.0",
-    "url": "https://github.com/pester/pester/archive/6.3.0.tar.gz",
-    "hash": "670d89c0361daf6c9531d4dff40c6b5aec099de8da2f1bb7981c7d0823a3f281",
-    "extract_dir": "pester-6.3.0",
+    "url": "https://github.com/pester/pester/archive/6.3.1.tar.gz",
+    "hash": "b4f07684ac7919872a1ca88c445b64e62948d4efe9fa0419a2681ad1b5242d65",
+    "extract_dir": "pester-6.3.1",
     "bin": "bin\\pester.bat",
     "post_install": [
         "$import = \"try { `$null = gcm pester -ea stop; import-module `\"$dir\\pester.psm1`\" } catch { }\"",
